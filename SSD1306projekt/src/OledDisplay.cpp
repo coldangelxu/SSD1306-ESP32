@@ -53,7 +53,7 @@ namespace js{
             oledDriver->command_send(ssd1306::COMMAND_PADS_CONFIGURATION, 0x12);
             oledDriver->command_send(ssd1306::COMMAND_MULTIPLEX_SET, 63);
             oledDriver->command_send(ssd1306::COMMAND_DISPLAY_OFFSET_SET, 0x00);
-            oledDriver->command_send(ssd1306::COMMAND_STARTLINE_SET);
+            oledDriver->command_send(ssd1306::COMMAND_STARTLINE_SET, 0x40);
         }
         oledActiveWidth = oledWidth;
         oledActiveHeight = oledHeight;
